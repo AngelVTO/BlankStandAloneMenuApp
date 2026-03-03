@@ -1,7 +1,7 @@
 {
-  "name": "BlankStandAloneMenuApp",
+  "name": "",
   "version": "0.0.1",
-  "author": "Ionic Framework",
+  "author": "Miguel Angel Morales Jimenez",
   "homepage": "https://ionicframework.com/",
   "scripts": {
     "ng": "ng",
@@ -27,6 +27,7 @@
     "@capacitor/keyboard": "8.0.1",
     "@capacitor/status-bar": "8.0.1",
     "@ionic/angular": "^8.0.0",
+    "git": "^0.1.5",
     "ionicons": "^7.0.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
@@ -60,5 +61,7 @@
     "karma-jasmine-html-reporter": "~2.1.0",
     "typescript": "~5.9.0"
   },
-  "description": "An Ionic project"
+  "description": "An Ionic project Standalone and menu",
+  "keywords": ["Standalone", "ionic", "capacitor", "menu"],
+  "license": "MIT"
 }
